@@ -1,0 +1,403 @@
+:root {
+  --main-bg-color: brown;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+}
+header{
+    background-color: white;
+    color:black;
+     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.logo{
+    display: flex;
+    width: 350px;
+    margin: 20px;
+    padding: 0 24px;
+    border-radius: 5px;
+}
+.logo-flip{
+    border-radius: 5px;
+    background-color: yellow;
+    margin-right: 20px;
+}
+.logo:hover{
+    cursor: pointer;
+}
+.logo-air{
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(191, 191, 191);
+}
+nav ul{
+    height: 58px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+nav ul li{
+    list-style: none;
+    padding: 3px;
+}
+nav ul li a{
+    color:black;
+    text-decoration: none;
+}
+.next{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+}
+#length{
+    padding-left: 40px;
+}
+input::placeholder{
+    font-size: 19px;
+}
+#length{
+    width: 70%;
+    height: 10vh;
+    margin-left: 50px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #4197dc;
+}
+.search{
+    width: 100%;
+    display: flex;
+    flex: 1;
+}
+.third{
+    display: flex;
+    border-top: 2px solid #b9aeae;
+    margin: 4px 15px 5px 15px;
+    border-bottom: 2px solid #b9aeae;
+}
+.third img{
+    height: 30px;
+    padding: 5px;
+}
+li{
+    display: flex;
+}
+.img1 p{
+    width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+}
+.third:hover{
+    cursor: pointer;
+}
+
+
+
+/*  MAIN CONTAINER */
+/* .container{
+    min-height: calc(100vh - 58px - 12vh); /*main ke height jo jaye 100 -58-12  jo bachi huva minus karke height aayege to main ke hogi 
+} */
+
+.container{
+    padding-bottom:20px ;
+}
+
+.slider{
+    display: flex;
+    overflow-x: auto;
+}
+.card{ 
+    width: 400px;
+    height: 180px;
+    margin: 15px;
+    flex-shrink: 0; 
+    overflow: hidden;  
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+
+.dis{
+    display: flex;
+}
+.card1{
+    width: 220px;
+    height: 250px;
+    margin: 15px;
+    flex-shrink: 0;
+}
+.card1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+
+}
+
+
+.also{
+    background-color: rgb(212, 243, 232);
+    margin: 20px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+}
+.also h2{
+    margin:15px;
+    padding-top: 20px;
+}
+.also p{
+    font-size: medium;
+    font-weight: 100;
+
+}
+.big{
+    margin-top:4px;
+    margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+    background-color: rgb(249, 255, 252);
+    border-radius: 20px;
+    gap: 20px;
+}
+.big .photo{
+    flex: 1;
+    height: 200px;
+    padding: 5px;
+    justify-content: space-between;
+}
+.photo img{
+    width: 100%;
+    height: 150px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.photo{
+    margin-top: 10px;
+}
+.photo p{
+    margin-top: 6px;
+    text-align: center;
+}
+
+
+.suggest{
+    background-color:rgb(241 227 255);
+    border-radius: 20px;
+    margin:40px;
+    padding-bottom: 20px;
+}
+
+.mo{
+    margin-top:4px;
+    display: flex;
+
+}
+.suggest h2{
+    margin-top: 5px;
+    margin-left: 10px;
+    font-size: 24px;
+    color: black;
+}
+.mobile{
+    background-color: rgb(194, 179, 210);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    height: 400px;
+    width: 300px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.mobile img{
+    width: 100%;
+    height: 300px;
+    object-fit:contain;
+    margin-bottom: 8px;
+    background-color: #eae0e0;
+    border-radius: 20px;
+}
+
+.mobile p{
+    margin: 5px 0;
+    font-size: 14px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+    
+}
+.mobile .colo{
+    color: blue;
+}
+
+
+.bestdeal h2{
+    margin: 10px;
+}
+
+.first{
+    display: flex;
+}
+.second{
+    display: flex;
+}
+
+
+.spot{
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right:40px;
+}
+.im img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.below{
+    display: flex;
+    margin-left: 30px;
+}
+
+
+
+.trend{
+    display: flex;
+}
+
+.trend .size{
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.size img{
+    width: 80px;
+    height: auto;
+    padding: 10px;
+}
+
+
+
+.summer{
+    margin: 20px;
+    background-color: #f3e0e3;
+    border-radius: 20px;
+    padding: 20px;
+}
+.summer h2{
+    margin:10px 20px 5px 20px;
+}
+.card3{
+    display: flex;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: plum;
+    margin-bottom: 30px;
+}
+.card3 .block{
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    border-radius: 12px;
+    justify-content: space-between;
+}
+.block{
+    padding: 20px;
+}
+
+.block img{
+    object-fit: cover;
+}
+.block p{
+    margin: 0;
+    color: black;
+    font-weight: bold;
+}
+
+
+
+
+
+.product{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px;
+}
+
+.card4{
+    background-color:rgb(251 247 247);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    justify-content: space-between;
+}
+.card4 img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card4 p{
+    margin: 5px 10px;
+}
+
+footer{
+    background-color:rgb(26, 26, 26);
+    color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 30px;
+}
+.footer-top{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 10px;
+}
+.col img{
+    height: 20px;
+    width: 20px;
+}
+svg {
+    fill: yellow;
+}
+
+.footer .col h4 {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.footer .col p {
+    font-size: 13px;
+    margin: 6px 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+.bottom{
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footer-top .line{
+    border-right: 2px solid rgb(143, 135, 135);
+    margin: 20px;
+}
+.bottom{
+    margin: 10px;
+    padding: 10px;
+    border-top: 2px solid rgb(144, 140, 140);
+}
